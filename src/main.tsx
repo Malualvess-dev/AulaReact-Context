@@ -6,8 +6,7 @@ import App from './App.tsx'
 
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import Pagina1 from './routes/Pagina1.tsx'
-import Pagina2
-from './routes/Pagina2.tsx'
+import Pagina2 from './routes/Pagina2.tsx'
 
 import { DadosProvider } from './context/DadosContext.tsx'
 
@@ -26,10 +25,8 @@ const router = createBrowserRouter([
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <DadosProvider>
-
     <RouterProvider router={router}/>
-
     </DadosProvider>
-    
+
   </StrictMode>,
 )
